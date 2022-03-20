@@ -1,6 +1,6 @@
 ## コーディング規約
 * [コメント](https://github.com/penguin-syan/PHP-Form-4-Expt/wiki/Coding-conventions-(comment))
-* [命名規則](https://github.com/penguin-syan/PHP-Form-4-Expt/wiki/%E3%82%B3%E3%83%BC%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%E8%A6%8F%E7%B4%84%EF%BC%9A%E5%91%BD%E5%90%8D%E8%A6%8F%E5%89%87)
+* [命名規則](https://github.com/penguin-syan/PHP-Form-4-Expt/wiki/Coding-conventions-(name))
 
 ## Git・GitHub規約
 * [Git・GitHubのコーディング規約]()
