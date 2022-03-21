@@ -1,5 +1,5 @@
 # 命名規則
-本リポジトリをライブラリ化するに当たり，PHP記述はPSR-1:Basic Coding Standardに準拠する
+本リポジトリをライブラリ化するに当たり，PHP記述は[PSR-1:Basic Coding Standard](https://www.php-fig.org/psr/psr-1/)に準拠する
 ### 共通
 * 原則英名で記述
   * 原則，すべての要素を一つ以上の英単語を用いた英名で記述
