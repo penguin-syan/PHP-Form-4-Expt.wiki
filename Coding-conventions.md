@@ -1,5 +1,11 @@
-# 命名規則
-本リポジトリをライブラリ化するに当たり，PHP記述は[PSR-1:Basic Coding Standard](https://www.php-fig.org/psr/psr-1/)に準拠する
+# PHPコーディング規約
+本リポジトリをライブラリ化するに当たり，PHP記述は[PSR-1:Basic Coding Standard](https://www.php-fig.org/psr/psr-1/)に準拠する．  
+また，可能な範囲で[PSR-12:Extended Coding Style](https://www.php-fig.org/psr/psr-12/)にも準拠する．  
+
+上述のPSRを基に，本リポジトリでは以下の通りコーディング規約を定める．
+
+---
+
 ### 共通
 * 原則英名で記述
   * 原則，すべての要素を一つ以上の英単語を用いた英名で記述
@@ -17,7 +23,7 @@
   * 例：`DATABASE_CONNECTION_ID`
 ### 変数
 * スネークケースで記名
-  * 
+  * hogehoge
   * 例：`$user_id`
 ### メソッド
 * キャメルケースで記名
