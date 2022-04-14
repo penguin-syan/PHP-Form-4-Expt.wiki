@@ -1,5 +1,5 @@
 ## 開発規約
-* [開発規約](https://github.com/penguin-syan/PHP-Form-4-Expt/wiki/Coding-conventions
+* [開発規約](https://github.com/penguin-syan/PHP-Form-4-Expt/wiki/Coding-conventions)
 
 ## コーディング規約
 * [PHPコーディング規則](https://github.com/penguin-syan/PHP-Form-4-Expt/wiki/Coding-conventions-(PHP))
