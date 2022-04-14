@@ -1,1 +1,1 @@
-##Git・GitHub開発規約
+## Git・GitHub開発規約
