@@ -4,7 +4,7 @@
 
 ## 開発手順
 本ライブラリの開発はGitHubのProjects機能を中心に，以下の手順で行う．
-### 1. [Projects](https://github.com/penguin-syan/PHP-Form-4-Expt/projects/1)を参照し，開発状況を把握する．
+### １. [Projects](https://github.com/penguin-syan/PHP-Form-4-Expt/projects/1)を参照し，開発状況を把握する．
 Projectsを参照すると，以下のような画面が表示される．  
 この画面では，プロジェクトのタスクやその進行状況が一覧表示されている．  
 <img src="https://user-images.githubusercontent.com/58884426/163713603-47ebc6b8-507c-4792-a630-01e83bdf13aa.png" width="70%">  
@@ -29,7 +29,17 @@ Projectsを参照すると，以下のような画面が表示される．
 #### ④担当者
 作業実施者のアイコンが表示されている．
 
-### issueを開き，タスクの詳細を確認する．
+### ２. issueを開き，タスクの詳細を確認する．
+看板のタイトルをクリックすると，右側に詳細が表示される．  
+必要に応じて`Show less`を開くことで表示量を増やすことができる．  
+概要やタスクの内容を確認し，自身が行うタスクを決定する．
+
+### ３. 開発を宣言する．
+自身が行うタスクを決定したら，実行するタスクの宣言を行う．  
+タスク担当の宣言はissue内とProjects内で行う．  
+**issue内の設定**  
+**Projects内の設定**
+
 1. 自身が開発を行う内容を，自身が所属する開発グループの作業中欄に移動させる．
 1. [Git・GitHub規約](https://github.com/penguin-syan/PHP-Form-4-Expt/wiki/Coding-conventions-(Git))に基づいた命名規則で開発用のブランチを作成する．
 1. 開発用ブランチないで開発を行う．この時，[PHPコーディング規約](https://github.com/penguin-syan/PHP-Form-4-Expt/wiki/Coding-conventions-(PHP))に基づいて開発を行う．
