@@ -1,5 +1,7 @@
 # 調整中！！！！！
+---
 # 作業規約
+* [事前準備](https://github.com/penguin-syan/PHP-Form-4-Expt/wiki/preparation)
 * [開発の流れ](https://github.com/penguin-syan/PHP-Form-4-Expt/wiki/development-flow)
 
 ## コーディング規約
