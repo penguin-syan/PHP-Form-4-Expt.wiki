@@ -62,6 +62,10 @@ Projectsを参照すると，以下のような画面が表示される．
 1. （すべてのコンフリクトが解消した状態で）`git push origin <BRANCH NAME>`コマンドを用いて，commit内容をGitHub上に記録する．
 
 ### ６．開発内容の適用申請
+以下の手順において，リモートリポジトリ（GitHub）に記録した内容をmainブランチに適用する
+1. `Pull requests`を開き，変更の適用前と適用先のブランチを選択する．
+1. `Create pull request`を選択し云々
+　︙
 
 
 ---
