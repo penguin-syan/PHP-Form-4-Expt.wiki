@@ -63,13 +63,9 @@ Projectsを参照すると，以下のような画面が表示される．
 
 ### ６．開発内容の適用申請
 以下の手順において，リモートリポジトリ（GitHub）に記録した内容をmainブランチに適用する
-1. `Pull requests`を開き，変更の適用前と適用先のブランチを選択する．
-1. `Create pull request`を選択し云々
-　︙
-
-
----
-1. 完成したものをGitHubにプッシュし，プルリクエストを行う．
-1. （コードオーナーはプルリクエストの承認を行う）
-1. プルリクエストが承認されたら変更をmainブランチに適用し，開発用ブランチは削除する．
-1. [Projects](https://github.com/penguin-syan/PHP-Form-4-Expt/projects/1)上の開発内容を完了欄に移動させる．
+1. `Pull requests`->`New pull request`の順に開く．
+1. `base`に`main`を選択し，`compare`に`開発したブランチ`を選択する．
+1. `Able to marge.`が表示されていることを確認し，`Create pull requestを選択する．
+1. 表示されるテンプレートに従い，行った変更の内容を記述する．記述後，`Create pull request`を選択する．
+1. Pull requestの作成後，`Projects`内の該当する看板を`作業完了（承認待ち）`に移動する．
+1. （CODEOWNERが）作成されたPull requestを確認し，問題がなければマージする．
