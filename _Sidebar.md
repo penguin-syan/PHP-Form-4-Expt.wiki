@@ -1,6 +1,3 @@
-**開発計画**
-* [開発計画](https://github.com/penguin-syan/PHP-Form-4-Expt/wiki/development-plan)
-
 **開発規約**
 * [事前準備](https://github.com/penguin-syan/PHP-Form-4-Expt/wiki/preparation) 
 * [開発規約](https://github.com/penguin-syan/PHP-Form-4-Expt/wiki/Coding-conventions)
