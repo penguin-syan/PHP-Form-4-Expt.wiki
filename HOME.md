@@ -1,7 +1,4 @@
-# 調整中！！！！！
----
-## 開発計画
-* [開発計画](https://github.com/penguin-syan/PHP-Form-4-Expt/wiki/development-plan)
+## 開発予定
 
 
 ## 作業規約
