@@ -81,5 +81,6 @@ Projectsを参照すると，以下のような画面が表示される．
 1. `base`に`main`を選択し，`compare`に`開発したブランチ`を選択する．
 1. `Able to marge.`が表示されていることを確認し，`Create pull request`を選択する．
 1. 表示されるテンプレートに従い，行った変更の内容を記述する．記述後，`Create pull request`を選択する．
+  * プルリクエストのタイトルは`Issuesの名称（[dev-xxx]xxxの開発 的な奴）`を入力する．
 1. Pull requestの作成後，`Projects`内の該当する看板を`作業完了（承認待ち）`に移動する．
 1. （CODEOWNERが）作成されたPull requestを確認し，問題がなければマージする．
