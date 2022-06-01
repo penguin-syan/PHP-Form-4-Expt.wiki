@@ -25,7 +25,6 @@
  * 全体での共通ルールとか仕様を書く．
  *
  * @access <アクセスレベル>
- * @author <名前>
  * @copyright <Year> <Author>
  */
 ```
