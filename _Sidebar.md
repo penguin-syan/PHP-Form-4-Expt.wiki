@@ -1,6 +1,6 @@
 * [Home](https://github.com/penguin-syan/PHP-Form-4-Expt/wiki)
   - 使い方
-* [ライブラリ開発者用ページ](https://github.com/penguin-syan/PHP-Form-4-Expt/wiki/develop)
+* [ライブラリ開発者用ページ](https://github.com/penguin-syan/PHP-Form-4-Expt/wiki/developer)
   - 開発規約
     - [事前準備](https://github.com/penguin-syan/PHP-Form-4-Expt/wiki/preparation) 
     - [開発規約](https://github.com/penguin-syan/PHP-Form-4-Expt/wiki/Coding-conventions)
