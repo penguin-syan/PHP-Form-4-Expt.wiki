@@ -7,6 +7,7 @@
 
 ## コーディング規約
 * [PHPコーディング規則](https://github.com/penguin-syan/PHP-Form-4-Expt/wiki/Coding-conventions-(PHP))
+* [セクションへの対応](https://github.com/penguin-syan/PHP-Form-4-Expt/wiki/Deal-for-section)
 * [コメント](https://github.com/penguin-syan/PHP-Form-4-Expt/wiki/Coding-conventions-(comment))
 
 
