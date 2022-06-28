@@ -67,6 +67,7 @@
   * 例：`DatabaseConnectAgent`
 
 ### ファイル
-* スネークケースで記名
-  * 各単語をアンダーバーで接続して記述
-  * 例：`database_connection.php`
+* パスカルケースで記名
+  * 各単語の先頭を大文字で記述
+  * 例：`DatabaseConnection.php`
+* 原則，クラスめいと同一とする
