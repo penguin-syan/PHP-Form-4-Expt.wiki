@@ -5,6 +5,10 @@
 以下の規約に基づき，専用の関数を作成すること．
 
 ## section用関数の作成規約
+### ファイル名
+クラス名と同一にする  
+例えば，クラス名が`HogeHoge`なら，ファイル名は`HogeHoge.php`となる
+
 ### クラス
 [PHPコーディング規約](https://github.com/penguin-syan/PHP-Form-4-Expt/wiki/Coding-conventions-(PHP))記載の開発規約に基づき，  
 ライブラリ利用者が呼び出す関数をクラス内に収納する．
