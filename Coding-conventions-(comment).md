@@ -25,7 +25,7 @@
  * 全体での共通ルールとか仕様を書く．
  *
  * @access <アクセスレベル>
- * @copyright <Year> <Author>
+ * @copyright 2022 HSSLab.
  */
 ```
 
