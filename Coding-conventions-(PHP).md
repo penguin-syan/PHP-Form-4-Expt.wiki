@@ -18,19 +18,18 @@
   * PHPコードがファイル末尾まで続く場合は終了宣言を行ってはならない．
 * ライブラリ利用者が呼び出す全ての関数はクラス内に収納すること．
   * クラス名は関数名と記述ケース以外を同一にする
-  * 関数名の末尾に`_array`を追加することはできる
-    * 但し`_array`の使用は`group_section`及び`random_section`用の関数にのみ認められる
+  * セクション用の関数は，その名称の末尾に`Array`を追加することはできる
     ```php
     // 良い例
     // クラス名と関数名が記述ケース以外同一である
     class HogeHoge {
-      function hoge_hoge() {...}
+      function hogeHoge() {...}
     } 
 
     // 悪い例
     // クラス名と関数名が記述ケース以外の部分でも異なる
     class HogeHoge {
-      function hoge_foo() {...}
+      function hogeFoo() {...}
     }
     ```
 ---
