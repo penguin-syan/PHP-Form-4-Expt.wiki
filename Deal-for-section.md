@@ -24,12 +24,12 @@
 class HogeHoge{
   // hoge_hogeという関数を作成
   // この関数にはそれぞれint, string, string型の3つの引数があるとする
-  public function hoge_hoge(int $arg_1, string $arg_2, string $arg_3){...}
+  public static function hoge_hoge(int $arg_1, string $arg_2, string $arg_3){...}
 
   // section用の関数を作成する
   // 命名規則に基づき，関数名は<関数名>_arrayとする
   // 引数は元の関数hoge_hoge()と型・数・順序など全て同一とする
-  public function hoge_hoge_array(int $arg_1, string $arg_2, string $arg_3){
+  public static function hoge_hoge_array(int $arg_1, string $arg_2, string $arg_3){
     // 戻り値は配列とする
     // 配列の中身は一番初めを関数名，以降を受け取った引数とする
     return ['hogehoge', $arg_1, $arg_2, $arg_3];
